@@ -1,27 +1,25 @@
 ### Navigation
 
-* [Home](Home)
-* [Getting Started](Getting-Started)
+* [Home](https://github.com/lutfizp/PLS-SEM-PY/wiki/Home)
 
 ---
 
 ### Configuration
-* [Environment Setup](Environment-Setup)
-* [Model Configuration](Model-Configuration)
+* [Environment Setup](https://github.com/lutfizp/PLS-SEM-PY/README.md)
+* [Model Configuration](https://github.com/lutfizp/PLS-SEM-PY/README.md)
 
 ---
 
 ### Theory and Logic
-* [Code Explanation](https://github.com/lutfizp/PLS-SEM-PY/blob/main/documentation/code_explanation.md)
-* [Logic and Formulas](https://github.com/lutfizp/PLS-SEM-PY/blob/main/documentation/logic_explanation.md)
+* [Code Explanation](https://github.com/lutfizp/PLS-SEM-PY/wiki/Code-Explanation)
+* [Logic Explanation](https://github.com/lutfizp/PLS-SEM-PY/wiki/Logic-Explanation)
 
 ---
 
 ### Customization
-* [Modifying Thresholds](Customizing-Thresholds)
+* [Modifying Thresholds](https://github.com/lutfizp/PLS-SEM-PY/README.md)
 
 ---
 
 ### Community
-* [Contributing](Contributing)
 * [Discussions](https://github.com/lutfizp/PLS-SEM-PY/discussions)
