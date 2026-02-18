@@ -5,8 +5,8 @@
 ---
 
 ### Configuration
-* [Environment Setup](https://github.com/lutfizp/PLS-SEM-PY/README.md)
-* [Model Configuration](https://github.com/lutfizp/PLS-SEM-PY/README.md)
+* [Environment Setup](https://github.com/lutfizp/PLS-SEM-PY/blob/main/README.md)
+* [Model Configuration](https://github.com/lutfizp/PLS-SEM-PY/blob/main/README.md)
 
 ---
 
@@ -17,7 +17,7 @@
 ---
 
 ### Customization
-* [Modifying Thresholds](https://github.com/lutfizp/PLS-SEM-PY/README.md)
+* [Modifying Thresholds](https://github.com/lutfizp/PLS-SEM-PY/blob/main/README.md)
 
 ---
 
