@@ -21,6 +21,6 @@ The core motivation behind this tool was a thesis requirement that prohibited th
 
 ### Where to Start?
 
-If you are new here, check out the [Getting Started](Getting-Started) page to set up your environment and run your first analysis.
+If you are new here, check out the [Getting Started](https://github.com/lutfizp/PLS-SEM-PY/blob/main/README.md) page to set up your environment and run your first analysis.
 
 If you want to understand the math behind the script, the [Logic and Formulas](https://github.com/lutfizp/PLS-SEM-PY/blob/main/documentation/logic_explanation.md) documentation provides a detailed breakdown.
