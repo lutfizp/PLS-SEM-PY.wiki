@@ -61,7 +61,7 @@ Since PLS-SEM is non-parametric, we use bootstrapping (resampling) to get T-Stat
   boot_paths['P-Values'] = 2 * (1 - t.cdf(boot_paths['t stat.'].abs(), df=499))
   ```
 - **Formula**:
-![Bootstrapping Formula](https://raw.githubusercontent.com/lutfizp/PLS-SEM-PY/main/bootstraping.png)
+![Bootstrapping Formula](https://raw.githubusercontent.com/lutfizp/PLS-SEM-PY/main/images/bootstraping.png) 
 
 ### Prediction Quality (f-Square)
 Measures the "effect size" of a specific path (Cohen, 1988).
