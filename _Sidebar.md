@@ -17,7 +17,7 @@
 ---
 
 ### Customization
-* [Modifying Thresholds](https://github.com/lutfizp/PLS-SEM-PY/blob/main/README.md)
+* [Modifying Thresholds](https://github.com/lutfizp/PLS-SEM-PY/blob/main/README.md#customizing-thresholds-rules)
 
 ---
 
